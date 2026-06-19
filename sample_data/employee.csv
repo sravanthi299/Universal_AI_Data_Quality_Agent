@@ -1,0 +1,16 @@
+employee_id,full_name,email,department,join_date,exit_date,salary,gender,country,active
+1001,Alice Johnson,alice.johnson@acme.com,Engineering,2019-03-15,,85000,Female,USA,true
+1002,  Bob Smith,bob.smith@acme.com,engineering,2020-07-01,,78000,male,United States,TRUE
+1003,Carol White,carol.white@acme.com,Marketing,2018-11-20,2023-05-30,69000,FEMALE,US,false
+1004,David Brown,not-an-email,Sales,2021-01-10,,,Male,Canada,true
+1005,Eva Green,eva.green@acme.com,Marketing,2022-06-05,,72000,female,CA,TRUE
+1006,Frank Black,frank.black@acme.com,Engineering,2017-09-12,2020-01-15,91000,M,USA,FALSE
+1007,Grace Lee,grace.lee@acme.com,sales,2023-02-28,,-50000,Female,Canada,true
+1008,Henry Adams,henry.adams@acme.com,HR,2016-04-18,,105000,male,United States,true
+1009,Henry Adams,henry.adams@acme.com,HR,2016-04-18,,105000,male,United States,true
+1010,Iris Stone,iris.stone@acme com,Engineering,2024-13-01,,68000,Female,USA,true
+1011,Jack Ryan,jack.ryan@acme.com,Finance,2019-08-22,2018-01-01,absolutely,Male,Mexico,maybe
+1012,Kara Voss,kara.voss@acme.com,finance,2020-12-30,,88000,F,MX,false
+1013,Liam Patel,,Engineering,2021-05-14,,   ,male,India,TRUE
+1014,Mia Wong,mia.wong@acme.com,Marketing,2022-10-09,,000079000,Female,IN,true
+1015,Noah Kim,noah.kim@acme.com,Sales,2023-07-19,,81000,Male,South Korea,true

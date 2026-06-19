@@ -1,0 +1,367 @@
+{
+  "schema": {
+    "row_count": 10,
+    "column_count": 5,
+    "columns": [
+      {
+        "name": "Employee_ID",
+        "inferred_type": "integer",
+        "pandas_dtype": "int64",
+        "non_null_count": 10,
+        "null_count": 0,
+        "null_percentage": 0.0,
+        "unique_count": 10,
+        "unique_percentage": 100.0,
+        "sample_values": [
+          "101",
+          "102",
+          "103",
+          "104",
+          "105"
+        ],
+        "semantic_meaning": "identifier"
+      },
+      {
+        "name": "Name",
+        "inferred_type": "text",
+        "pandas_dtype": "object",
+        "non_null_count": 9,
+        "null_count": 1,
+        "null_percentage": 10.0,
+        "unique_count": 9,
+        "unique_percentage": 100.0,
+        "sample_values": [
+          "John",
+          "Sarah",
+          "Mike",
+          "Emma",
+          "David"
+        ],
+        "semantic_meaning": "name_like"
+      },
+      {
+        "name": "Department",
+        "inferred_type": "categorical",
+        "pandas_dtype": "object",
+        "non_null_count": 9,
+        "null_count": 1,
+        "null_percentage": 10.0,
+        "unique_count": 4,
+        "unique_percentage": 44.44,
+        "sample_values": [
+          "IT",
+          "HR",
+          "Finance",
+          "IT",
+          "Marketing"
+        ],
+        "semantic_meaning": "categorical"
+      },
+      {
+        "name": "Salary",
+        "inferred_type": "integer",
+        "pandas_dtype": "float64",
+        "non_null_count": 8,
+        "null_count": 2,
+        "null_percentage": 20.0,
+        "unique_count": 8,
+        "unique_percentage": 100.0,
+        "sample_values": [
+          "55000.0",
+          "48000.0",
+          "62000.0",
+          "51000.0",
+          "47000.0"
+        ],
+        "semantic_meaning": "monetary"
+      },
+      {
+        "name": "Experience",
+        "inferred_type": "integer",
+        "pandas_dtype": "float64",
+        "non_null_count": 8,
+        "null_count": 2,
+        "null_percentage": 20.0,
+        "unique_count": 5,
+        "unique_percentage": 62.5,
+        "sample_values": [
+          "3.0",
+          "2.0",
+          "5.0",
+          "4.0",
+          "2.0"
+        ],
+        "semantic_meaning": "integer"
+      }
+    ]
+  },
+  "missing": {
+    "total_missing": 6,
+    "total_cells": 50,
+    "overall_percentage": 12.0,
+    "columns": [
+      {
+        "column": "Employee_ID",
+        "missing_count": 0,
+        "missing_percentage": 0.0,
+        "severity": "Low"
+      },
+      {
+        "column": "Name",
+        "missing_count": 1,
+        "missing_percentage": 10.0,
+        "severity": "Medium"
+      },
+      {
+        "column": "Department",
+        "missing_count": 1,
+        "missing_percentage": 10.0,
+        "severity": "Medium"
+      },
+      {
+        "column": "Salary",
+        "missing_count": 2,
+        "missing_percentage": 20.0,
+        "severity": "Medium"
+      },
+      {
+        "column": "Experience",
+        "missing_count": 2,
+        "missing_percentage": 20.0,
+        "severity": "Medium"
+      }
+    ]
+  },
+  "duplicates": {
+    "exact_duplicate_count": 0,
+    "exact_duplicate_percentage": 0.0,
+    "near_duplicate_pairs": 0,
+    "near_duplicate_clusters": [],
+    "exact_preview": []
+  },
+  "validation": {
+    "total_invalid": 0,
+    "columns": [
+      {
+        "column": "Employee_ID",
+        "inferred_type": "integer",
+        "invalid_count": 0,
+        "invalid_percentage": 0.0,
+        "issues": [],
+        "invalid_examples": []
+      },
+      {
+        "column": "Name",
+        "inferred_type": "text",
+        "invalid_count": 0,
+        "invalid_percentage": 0.0,
+        "issues": [],
+        "invalid_examples": []
+      },
+      {
+        "column": "Department",
+        "inferred_type": "categorical",
+        "invalid_count": 0,
+        "invalid_percentage": 0.0,
+        "issues": [],
+        "invalid_examples": []
+      },
+      {
+        "column": "Salary",
+        "inferred_type": "integer",
+        "invalid_count": 0,
+        "invalid_percentage": 0.0,
+        "issues": [],
+        "invalid_examples": []
+      },
+      {
+        "column": "Experience",
+        "inferred_type": "integer",
+        "invalid_count": 0,
+        "invalid_percentage": 0.0,
+        "issues": [],
+        "invalid_examples": []
+      }
+    ]
+  },
+  "outliers": {
+    "columns": [
+      {
+        "column": "Employee_ID",
+        "zscore_outliers": 0,
+        "iqr_outliers": 0,
+        "total_count": 10,
+        "outlier_percentage": 0.0,
+        "lower_bound": 96.5,
+        "upper_bound": 114.5
+      },
+      {
+        "column": "Salary",
+        "zscore_outliers": 0,
+        "iqr_outliers": 0,
+        "total_count": 8,
+        "outlier_percentage": 0.0,
+        "lower_bound": 36375.0,
+        "upper_bound": 73375.0
+      },
+      {
+        "column": "Experience",
+        "zscore_outliers": 0,
+        "iqr_outliers": 0,
+        "total_count": 8,
+        "outlier_percentage": 0.0,
+        "lower_bound": -0.625,
+        "upper_bound": 8.375
+      }
+    ],
+    "isolation_forest_anomalies": 0,
+    "isolation_forest_percentage": 0.0
+  },
+  "statistics": {
+    "columns": [
+      {
+        "column": "Employee_ID",
+        "count": 10,
+        "minimum": 101.0,
+        "maximum": 110.0,
+        "mean": 105.5,
+        "median": 105.5,
+        "mode": 101.0,
+        "std_dev": 3.0277,
+        "variance": 9.1667,
+        "skewness": 0.0,
+        "kurtosis": -1.2242,
+        "q1": 103.25,
+        "q3": 107.75
+      },
+      {
+        "column": "Salary",
+        "count": 8,
+        "minimum": 47000.0,
+        "maximum": 62000.0,
+        "mean": 54500.0,
+        "median": 54000.0,
+        "mode": 47000.0,
+        "std_dev": 5756.9833,
+        "variance": 33142857.1429,
+        "skewness": 0.036,
+        "kurtosis": -1.4448,
+        "q1": 50250.0,
+        "q3": 59500.0
+      },
+      {
+        "column": "Experience",
+        "count": 8,
+        "minimum": 2.0,
+        "maximum": 6.0,
+        "mean": 3.75,
+        "median": 3.5,
+        "mode": 2.0,
+        "std_dev": 1.488,
+        "variance": 2.2143,
+        "skewness": 0.1738,
+        "kurtosis": -1.3382,
+        "q1": 2.75,
+        "q3": 5.0
+      }
+    ]
+  },
+  "text_quality": {
+    "columns": [
+      {
+        "column": "Name",
+        "leading_space_count": 0,
+        "trailing_space_count": 0,
+        "multiple_space_count": 0,
+        "special_char_count": 0,
+        "encoding_issue_count": 0,
+        "empty_string_count": 0,
+        "unusual_length_count": 0,
+        "issues": []
+      },
+      {
+        "column": "Department",
+        "leading_space_count": 0,
+        "trailing_space_count": 0,
+        "multiple_space_count": 0,
+        "special_char_count": 0,
+        "encoding_issue_count": 0,
+        "empty_string_count": 0,
+        "unusual_length_count": 0,
+        "issues": []
+      }
+    ]
+  },
+  "patterns": {
+    "columns": [
+      {
+        "column": "Employee_ID",
+        "detected_pattern": "id_field",
+        "confidence": 1.0,
+        "match_count": 10,
+        "sample_size": 10
+      }
+    ]
+  },
+  "consistency": {
+    "columns": []
+  },
+  "scores": {
+    "completeness": 88.0,
+    "accuracy": 100.0,
+    "consistency": 100.0,
+    "validity": 100.0,
+    "uniqueness": 100.0,
+    "overall": 97.0
+  },
+  "business_rules": {
+    "source": "heuristic",
+    "rules": [
+      {
+        "column": "Employee_ID",
+        "rule": "'Employee_ID' should be greater than or equal to 0.",
+        "rationale": "All observed values are non-negative.",
+        "severity": "medium"
+      },
+      {
+        "column": "Employee_ID",
+        "rule": "'Employee_ID' should contain unique values.",
+        "rationale": "Column behaves like a unique identifier.",
+        "severity": "high"
+      },
+      {
+        "column": "Employee_ID",
+        "rule": "'Employee_ID' should never be null.",
+        "rationale": "No missing values observed in this column.",
+        "severity": "low"
+      },
+      {
+        "column": "Salary",
+        "rule": "'Salary' should be greater than or equal to 0.",
+        "rationale": "All observed values are non-negative.",
+        "severity": "medium"
+      },
+      {
+        "column": "Experience",
+        "rule": "'Experience' should be greater than or equal to 0.",
+        "rationale": "All observed values are non-negative.",
+        "severity": "medium"
+      }
+    ]
+  },
+  "anomaly_explanations": [
+    {
+      "title": "No significant anomalies",
+      "explanation": "No notable outliers or type violations were detected."
+    }
+  ],
+  "recommendations": {
+    "source": "heuristic",
+    "recommendations": [
+      "Address missing values: impute numeric gaps with median/mean and categorical gaps with the mode, or collect missing data.",
+      "Establish automated validation rules to prevent regressions in future data loads."
+    ],
+    "executive_summary": "The dataset achieved an overall quality score of 97.0/100. Completeness stands at 88.0, validity at 100.0, and consistency at 100.0. Quality is strong with only minor remediation needed."
+  },
+  "drift": {}
+}
